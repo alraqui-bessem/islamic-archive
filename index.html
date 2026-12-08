@@ -1,228 +1,77 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>الأرشيف العلمي للشيخين كمال المرزوقي وقيس الخياري</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Cairo', sans-serif; background-color: #f9f9f9; color: #333; line-height: 1.8; }
-        header { background-color: #ffffff; border-bottom: 1px solid #eaeaea; padding: 20px; text-align: center; }
-        header h1 { font-size: 24px; color: #1a365d; margin-bottom: 5px; }
-        header p { color: #666; font-size: 14px; margin-bottom: 12px; }
-        .social-header-btn { display: inline-flex; align-items: center; gap: 8px; background-color: #1877f2; color: #fff; padding: 6px 14px; border-radius: 20px; text-decoration: none; font-size: 13px; transition: 0.3s; }
-        .social-header-btn:hover { background-color: #145dbf; }
-        nav { background-color: #1a365d; display: flex; justify-content: center; flex-wrap: wrap; padding: 10px; }
-        nav a { color: #ffffff; text-decoration: none; padding: 8px 15px; font-size: 14px; transition: 0.3s; }
-        nav a:hover { color: #cbd5e1; }
-        
-        /* تنسيق قسم الـ Hero والآية الكريمة */
-        .hero { background: linear-gradient(rgba(26,54,93,0.9), rgba(26,54,93,0.9)), #1a365d; color: #fff; text-align: center; padding: 45px 20px; }
-        .ayah-text { font-size: 22px; font-weight: 700; color: #f6e05e; margin-bottom: 12px; line-height: 2; max-width: 800px; margin-left: auto; margin-right: auto; }
-        .ayah-info { font-size: 15px; color: #cbd5e1; letter-spacing: 0.5px; }
-
-        .container { max-width: 1000px; margin: 30px auto; padding: 0 20px; }
-        .section-title { font-size: 20px; color: #1a365d; border-bottom: 2px solid #1a365d; padding-bottom: 8px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; }
-        .section-title a { font-size: 14px; color: #b7791f; text-decoration: none; }
-        .section-title a:hover { text-decoration: underline; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 40px; }
-        .card { background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border-right: 4px solid #1a365d; display: flex; flex-direction: column; justify-content: space-between; }
-        .card h3 { font-size: 18px; color: #1a365d; margin-bottom: 8px; line-height: 1.4; }
-        .card-author { font-size: 13px; color: #4a5568; font-weight: bold; margin-bottom: 10px; }
-        .card-snippet { font-size: 14px; color: #4a5568; margin-bottom: 15px; }
-        .action-btn { display: inline-block; background-color: #1a365d; color: #fff; padding: 6px 14px; border-radius: 4px; text-decoration: none; font-size: 13px; text-align: center; transition: 0.3s; align-self: flex-start; }
-        .action-btn:hover { background-color: #2c5282; }
-        .media-container { width: 100%; margin-bottom: 15px; border-radius: 6px; overflow: hidden; background: #000; }
-        .media-container iframe { width: 100%; height: 180px; display: block; border: none; }
-
-        footer { background-color: #1a365d; color: #ffffff; text-align: center; padding: 18px 20px; margin-top: 40px; font-size: 14px; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الراقي بسام المشرقي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-    <header>
-        <h1>الأرشيف العلمي للشيخين كمال المرزوقي وقيس الخياري</h1>
-        <p>منصة خاصة بالأرشيف العلمي للشيخين كمال المرزوقي وقيس الخياري</p>
-        <a href="https://m.facebook.com/profile.php?id=61588231537006" target="_blank" rel="noopener noreferrer" class="social-header-btn">
-            <i class="fab fa-facebook"></i> صفحتنا على الفيسبوك
-        </a>
-    </header>
-
-    <nav>
-        <a href="index.html">الرئيسية</a>
-        <a href="about.html">عن الشيخين</a>
-        <a href="articles.html">المقالات</a>
-        <a href="lectures.html">المحاضرات والدروس</a>
-        <a href="fatwas.html">الفتاوى</a>
-        <a href="durar.html">درر وفوائد للشيخين</a>
-    </nav>
-
-    <div class="hero">
-        <div class="ayah-text">﴿ إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ ۚ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا﴾</div>
-        <div class="ayah-info">[ الأحزاب: 56]</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <span class="badge"><i class="fa-solid fa-moon"></i> بسم الله الرحمن الرحيم</span>
+        <h1 class="site-title">الراقي بسام المشرقي</h1>
+        <p class="site-subtitle">منصة علمية خاصة بالرقية الشرعية وكل ما يتعلق بها</p>
+      </div>
+      <nav class="main-nav" aria-label="الأقسام الرئيسية">
+        <a href="index.html" class="nav-link active"><i class="fa-solid fa-house"></i> الرئيسية</a>
+        <a href="articles.html" class="nav-link"><i class="fa-solid fa-feather-pointed"></i> المقالات</a>
+        <a href="mujarabbat.html" class="nav-link"><i class="fa-solid fa-book-open"></i> المجربات</a>
+        <a href="fawaid.html" class="nav-link"><i class="fa-solid fa-lightbulb"></i> الفوائد واللطائف</a>
+        <a href="ruqya-fatwas.html" class="nav-link"><i class="fa-solid fa-scale-balanced"></i> فتاوى الرقى والعلاجات</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="container">
+  <main class="container main-content">
+    <aside class="hadith-card" aria-label="حديث نبوي شريف">
+      <p class="hadith-text">
+        عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ:
+        <strong class="hadith-quote">«أَوْلَى النَّاسِ بِي يَوْمَ الْقِيَامَةِ أَكْثَرُهُمْ عَلَيَّ صَلَاةً»</strong>
+      </p>
+      <span class="hadith-source"><i class="fa-solid fa-bookmark"></i> أخرجه الإمام الترمذي</span>
+    </aside>
 
-        <!-- قسم عن الشيخين -->
-        <div class="section-title">
-            <span>عن الشيخين</span>
-            <a href="about.html">عرض الكل <i class="fas fa-arrow-left"></i></a>
-        </div>
-        <div class="grid">
-            <div class="card">
-                <div>
-                    <h3>الشيخ كمال المرزوقي</h3>
-                    <div class="card-snippet">يترأس جامعة الإمام مالك للعلوم الشرعية منذ عام 2013، وتتوزع اهتماماته بين العلوم الشرعية وعلم النفس والذكاء الاصطناعي.</div>
-                </div>
-                <a href="about.html?sheikh=kamal" class="action-btn">قراءة المقال كاملة</a>
-            </div>
+    <section class="sections-grid" aria-label="أقسام الموقع">
+      <a href="articles.html" class="section-box">
+        <div class="section-icon"><i class="fa-solid fa-feather-pointed"></i></div>
+        <h2>المقالات</h2>
+        <p>مقالات وتأملات في الرقية واليقين وضوابط الاستشفاء والمنهج.</p>
+        <span class="section-cta">تصفح المقالات <i class="fa-solid fa-arrow-left"></i></span>
+      </a>
 
-            <div class="card">
-                <div>
-                    <h3>الشيخ قيس الخياري</h3>
-                    <div class="card-snippet">عُرف بعنايته بالعلوم الشرعية، ودراسة الحديث النبوي الشريف، ومسائل الاعتقاد، وله العديد من المؤلفات العلمية.</div>
-                </div>
-                <a href="about.html?sheikh=qais" class="action-btn">قراءة المقال كاملة</a>
-            </div>
-        </div>
-        
-        <!-- قسم المقالات -->
-        <div class="section-title">
-            <span>أحدث المقالات</span>
-            <a href="articles.html">عرض الكل <i class="fas fa-arrow-left"></i></a>
-        </div>
-        <div class="grid" id="latestArticlesContainer"></div>
+      <a href="mujarabbat.html" class="section-box">
+        <div class="section-icon"><i class="fa-solid fa-book-open"></i></div>
+        <h2>المجربات</h2>
+        <p>نقولات وفوائد وتجارب مضبوطة في باب الاستشفاء والدعاء والرقية.</p>
+        <span class="section-cta">تصفح المجربات <i class="fa-solid fa-arrow-left"></i></span>
+      </a>
 
-        <!-- قسم المحاضرات -->
-        <div class="section-title">
-            <span>أحدث المحاضرات والدروس</span>
-            <a href="lectures.html">عرض الكل <i class="fas fa-arrow-left"></i></a>
-        </div>
-        <div class="grid" id="latestLecturesContainer"></div>
+      <a href="fawaid.html" class="section-box">
+        <div class="section-icon"><i class="fa-solid fa-lightbulb"></i></div>
+        <h2>الفوائد واللطائف</h2>
+        <p>لطائف علمية وتنبيهات مختصرة تجمع بين التوكل واليقين وحسن العمل.</p>
+        <span class="section-cta">تصفح الفوائد واللطائف <i class="fa-solid fa-arrow-left"></i></span>
+      </a>
 
-        <!-- قسم الفتاوى -->
-        <div class="section-title">
-            <span>أحدث الفتاوى</span>
-            <a href="fatwas.html">عرض الكل <i class="fas fa-arrow-left"></i></a>
-        </div>
-        <div class="grid" id="latestFatwasContainer"></div>
+      <a href="ruqya-fatwas.html" class="section-box">
+        <div class="section-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+        <h2>فتاوى الرقى والعلاجات</h2>
+        <p>فتاوى وتوجيهات شرعية متعلقة بالرقية وضوابط العلاجات والوسائل.</p>
+        <span class="section-cta">تصفح الفتاوى <i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+    </section>
+  </main>
 
-        <!-- قسم درر وفوائد للشيخين -->
-        <div class="section-title">
-            <span>أحدث الدرر والفوائد</span>
-            <a href="durar.html">عرض الكل <i class="fas fa-arrow-left"></i></a>
-        </div>
-        <div class="grid" id="latestDurarContainer"></div>
-
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="duaa-line">لا تنس أن تصلي وتسلم على رسول الله ﷺ</p>
     </div>
-
-    <footer>
-        لا تنسنا من دعوة صالحة بظهر الغيب
-    </footer>
-
-    <!-- ملفات البيانات -->
-    <script src="articles.js"></script>
-    <script src="lectures.js"></script>
-    <script src="fatwas.js"></script>
-    <script src="durar.js"></script>
-
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            
-            // 1. المقالات
-            const articlesContainer = document.getElementById("latestArticlesContainer");
-            if (typeof allArticles !== 'undefined' && allArticles.length > 0) {
-                let html = "";
-                allArticles.slice(0, 3).forEach(item => {
-                    html += `
-                        <div class="card">
-                            <div>
-                                <h3>${item.title}</h3>
-                                <div class="card-author">${item.author}</div>
-                                <div class="card-snippet">${item.snippet}</div>
-                            </div>
-                            <a href="read-article.html?id=${encodeURIComponent(item.id)}" class="action-btn">قراءة المقال كاملة</a>
-                        </div>
-                    `;
-                });
-                articlesContainer.innerHTML = html;
-            }
-
-            // 2. المحاضرات
-            const lecturesContainer = document.getElementById("latestLecturesContainer");
-            if (typeof allLectures !== 'undefined' && allLectures.length > 0) {
-                let html = "";
-                allLectures.slice(0, 3).forEach(item => {
-                    let mediaHtml = "";
-                    let targetUrl = item.mediaUrl || item.youtubeUrl || item.url || "";
-                    
-                    if (targetUrl) {
-                        let regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=)([^#\&\?]*).*/;
-                        let match = targetUrl.match(regExp);
-                        let ytId = (match && match[2].length === 11) ? match[2] : '';
-                        if (ytId) {
-                            mediaHtml = `<div class="media-container"><iframe src="https://www.youtube.com/embed/${ytId}" allowfullscreen></iframe></div>`;
-                        }
-                    }
-
-                    html += `
-                        <div class="card">
-                            <div>
-                                ${mediaHtml}
-                                <h3>${item.title}</h3>
-                                <div class="card-author">${item.author}</div>
-                                <div class="card-snippet">${item.snippet}</div>
-                            </div>
-                            <a href="read-lecture.html?id=${encodeURIComponent(item.id)}" class="action-btn">مشاهدة الدرس</a>
-                        </div>
-                    `;
-                });
-                lecturesContainer.innerHTML = html;
-            }
-
-            // 3. الفتاوى
-            const fatwasContainer = document.getElementById("latestFatwasContainer");
-            if (typeof allFatwas !== 'undefined' && allFatwas.length > 0) {
-                let html = "";
-                allFatwas.slice(0, 3).forEach(item => {
-                    html += `
-                        <div class="card">
-                            <div>
-                                <h3>${item.title}</h3>
-                                <div class="card-author">${item.author}</div>
-                                <div class="card-snippet">${item.snippet}</div>
-                            </div>
-                            <a href="read-fatwa.html?id=${encodeURIComponent(item.id)}" class="action-btn" style="background-color: #b7791f;">قراءة الفتوى كاملة</a>
-                        </div>
-                    `;
-                });
-                fatwasContainer.innerHTML = html;
-            }
-
-            // 4. درر وفوائد للشيخين
-            const durarContainer = document.getElementById("latestDurarContainer");
-            if (typeof allDurar !== 'undefined' && allDurar.length > 0) {
-                let html = "";
-                allDurar.slice(0, 3).forEach(item => {
-                    html += `
-                        <div class="card">
-                            <div>
-                                <h3>${item.title}</h3>
-                                <div class="card-author">${item.author}</div>
-                                <div class="card-snippet">${item.snippet}</div>
-                            </div>
-                            <a href="read-durar.html?id=${encodeURIComponent(item.id)}" class="action-btn">قراءة الفائدة كاملة</a>
-                        </div>
-                    `;
-                });
-                durarContainer.innerHTML = html;
-            }
-
-        });
-    </script>
+  </footer>
 </body>
-    </html>
-            
+</html>
